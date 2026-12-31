@@ -1,5 +1,8 @@
 # Crown Ricochet · Privacy policy
 
+> **[Current privacy policy](https://crown.erjiedaoshu.cn/en/privacy/) · [新版隐私政策](https://crown.erjiedaoshu.cn/privacy/)**  
+> [Developer website](https://crown.erjiedaoshu.cn/en/) · [开发者官网](https://crown.erjiedaoshu.cn/)
+
 Effective December 27, 2026 · [简体中文](#中文隐私政策) · [Game support](README.md)
 
 You can play Crown Ricochet offline without registering. The game does not send your gameplay or personal data to us. It contains no ads, tracking tools, or third-party analytics or advertising SDKs. All voices are built in. The game does not access the microphone or record you.
@@ -22,7 +25,7 @@ If you email [support@erjiedaoshu.cn](mailto:support@erjiedaoshu.cn), we receive
 
 You can use the same address to ask about your information, withdraw consent for optional correspondence or request deletion of support messages, including those concerning your child. Please omit passwords, verification codes and payment details.
 
-GitHub hosts these pages. When you open them, GitHub may process your IP address, device information and request time under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+GitHub hosts this archived copy. When you open them, GitHub may process your IP address, device information and request time under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ---
 
@@ -50,4 +53,4 @@ Apple 处理付款并保存购买记录。游戏通过 StoreKit 显示本地价�
 
 你可以通过同一邮箱查询相关信息，要求停止后续邮件联系或申请删除售后邮件。家长或监护人也可以申请删除涉及孩子的邮件。请勿发送密码、验证码或付款资料。
 
-支持页和隐私政策由 GitHub 托管。打开这些页面时，GitHub 可能会按照 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)处理你的 IP 地址、设备信息和访问时间。
+此处保留的旧版文档由 GitHub 托管。打开这些页面时，GitHub 可能会按照 [GitHub 隐私声明](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)处理你的 IP 地址、设备信息和访问时间。
