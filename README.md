@@ -1,5 +1,8 @@
 # Crown Ricochet · Support
 
+> **[Game support](https://crown.erjiedaoshu.cn/en/support/) · [中文支持](https://crown.erjiedaoshu.cn/support/)**  
+> [Developer website](https://crown.erjiedaoshu.cn/en/) · [开发者官网](https://crown.erjiedaoshu.cn/)
+
 [简体中文](#中文支持) · [Privacy policy](PRIVACY.md) · [support@erjiedaoshu.cn](mailto:support@erjiedaoshu.cn)
 
 ## Getting started
